@@ -22,6 +22,7 @@ Download the file that matches your Minecraft version:
 |---|---|---|
 | 26.3 | [`zoomplus-26.3.jar`](zoomplus-26.3.jar) | 26.3-1.0.0 |
 | 26.2 | [`zoomplus-26.2.jar`](zoomplus-26.2.jar) | 26.2-1.0.0 |
+| 26.1 – 26.1.2 | [`zoomplus-26.1.jar`](zoomplus-26.1.jar) | 26.1-1.0.0 |
 | 1.21.11 | [`zoomplus-1.0.0.jar`](zoomplus-1.0.0.jar) | 1.0.0 |
 
 ZoomPlus is also available on [Modrinth](https://modrinth.com/project/zoomplus).
@@ -30,7 +31,7 @@ See the [Changelog](CHANGELOG.md) for what changed in each version.
 
 ## Compatibility
 
-- Minecraft: 26.3, 26.2, 1.21.11
+- Minecraft: 26.3, 26.2, 26.1 – 26.1.2, 1.21.11
 - Mod Loader: Fabric
 - Fabric API: Required
 - Java: 25 (Minecraft 26.x), 21 (Minecraft 1.21.11)

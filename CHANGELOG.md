@@ -7,6 +7,7 @@ Each release targets one Minecraft version — download the file that matches yo
 |---|---|---|
 | `zoomplus-26.3.jar` | 26.3 | 26.3-1.0.0 |
 | `zoomplus-26.2.jar` | 26.2 | 26.2-1.0.0 |
+| `zoomplus-26.1.jar` | 26.1 – 26.1.2 | 26.1-1.0.0 |
 | `zoomplus-1.0.0.jar` | 1.21.11 | 1.0.0 |
 
 ---
@@ -43,6 +44,25 @@ Each release targets one Minecraft version — download the file that matches yo
 ### Requirements
 - Minecraft 26.2
 - Fabric Loader 0.20.1 or newer
+- Fabric API
+- Java 25
+- Mod Menu (optional, for the settings screen)
+
+---
+
+## 26.1-1.0.0 — Minecraft 26.1 – 26.1.2
+
+Works on Minecraft 26.1, 26.1.1 and 26.1.2.
+
+### Changed
+- Updated to Minecraft 26.1 (the first unobfuscated Minecraft version).
+- Updated to Fabric API 0.155.3+26.1.2 and Mod Menu 18.0.0.
+- Updated FOV zoom, view bobbing, HUD and hand rendering for Minecraft 26.1's new camera and rendering system.
+- Now requires Java 25.
+
+### Requirements
+- Minecraft 26.1, 26.1.1 or 26.1.2
+- Fabric Loader 0.18.4 or newer
 - Fabric API
 - Java 25
 - Mod Menu (optional, for the settings screen)
