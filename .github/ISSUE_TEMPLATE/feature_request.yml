@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a new feature or an improvement for ZoomPlus
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like ZoomPlus to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      description: When would you use it?
+  - type: textarea
+    id: how
+    attributes:
+      label: How should it work?
+      description: Optional. Keys, settings, or how it should look.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download on Modrinth
+    url: https://modrinth.com/project/zoomplus
+    about: Get the latest version of ZoomPlus.
+  - name: Discord
+    url: https://discord.gg/hJpFwaZEk2
+    about: Ask questions and chat with the community.

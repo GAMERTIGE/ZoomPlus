@@ -1,0 +1,42 @@
+name: Mod compatibility issue
+description: ZoomPlus doesn't work well together with another mod
+title: "[Compat] "
+labels: ["compatibility"]
+body:
+  - type: input
+    id: other-mod
+    attributes:
+      label: Conflicting mod and its version
+      placeholder: "Sodium 0.8.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mc-version
+    attributes:
+      label: Minecraft version
+      options:
+        - "26.3"
+        - "26.2"
+        - "1.21.11"
+        - Other (write it in the description)
+    validations:
+      required: true
+  - type: input
+    id: zoomplus-version
+    attributes:
+      label: ZoomPlus version
+      placeholder: "26.3-1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What goes wrong?
+      description: Does it crash, or does a feature not work? Does it work when the other mod is removed?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash report or latest.log
+      description: Upload the file, or paste a link from https://mclo.gs.

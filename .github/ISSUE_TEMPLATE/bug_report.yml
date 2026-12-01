@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in ZoomPlus is broken or crashes the game
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please fill in as much as you can so the bug can be reproduced.
+  - type: dropdown
+    id: mc-version
+    attributes:
+      label: Minecraft version
+      options:
+        - "26.3"
+        - "26.2"
+        - "1.21.11"
+        - Other (write it in the description)
+    validations:
+      required: true
+  - type: input
+    id: zoomplus-version
+    attributes:
+      label: ZoomPlus version
+      placeholder: "26.3-1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: loader-version
+    attributes:
+      label: Fabric Loader and Fabric API versions
+      placeholder: "Loader 0.20.1, Fabric API 0.168.0+26.3"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect to happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Hold C to zoom
+        2. Scroll up
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other installed mods
+      description: List your other mods, or write "none".
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash report or latest.log
+      description: Upload the file, or paste a link from https://mclo.gs. Find it in `.minecraft/logs/latest.log` or `.minecraft/crash-reports/`.
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or videos
+      description: Optional, but very helpful for visual bugs.
